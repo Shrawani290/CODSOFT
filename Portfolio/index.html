@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://kit.fontawesome.com/442d3972dc.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+  <!-- Side Navigation -->
+  <nav class="side-nav">
+    <img src="./photos/logo.jpeg" class="logo" alt="Tushari Logo" />
+    <ul>
+      <li><a href="#header">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+
+    <!-- Header -->
+    <header id="header">
+      <div class="header-text">
+        <p>Aspiring Web Developer | BCA Student | Learning Full-Stack Development |<br> Passionate About Building Websites</p>
+        <h1>Hi, I'm <span>Shrawani</span><br />Mirashe From India</h1>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about">
+      <div class="row">
+        <div class="about-col-1">
+          <img src="../Portfolio/photos/user.jpeg" alt="Profile Picture" />
+        </div>
+        <div class="about-col-2">
+          <h1 class="sub-title">About Me</h1>
+          <p>
+            I’m currently pursuing my Bachelor’s in Computer Applications (BCA) and learning web development through some paid course. I also have experience in digital marketing and love blending data, creativity, and code.
+          </p>
+
+          <div class="tab-titles">
+            <p class="tab-links active-link" onclick="opentab(event, 'Skills')">Skills</p>
+            <p class="tab-links" onclick="opentab(event, 'Experience')">Experience</p>
+            <p class="tab-links" onclick="opentab(event, 'Education')">Education</p>
+          </div>
+
+          <div class="tab-contents active-tab" id="Skills">
+            <ul>
+              <li><span>SQL & Azure</span><br />Analyzing and managing data</li>
+              <li><span>Web Development</span><br />Responsive website creation</li>
+              <li><span>Digital Marketing</span><br />SEO, analytics, and online campaigns</li>
+            </ul>
+          </div>
+
+          <div class="tab-contents" id="Experience">
+            <ul>
+              <li><span>2025 - Present</span><br />Learning Data Analytics (SQL & Azure)</li>
+              <li><span>2024 - 2025</span><br />Digital Marketing Intern at Lighthouse Infosystem Pvt. Ltd.</li>
+            </ul>
+          </div>
+
+          <div class="tab-contents" id="Education">
+            <ul>
+              <li><span>2023 - Present</span><br />BCA - Bachelor of Computer Applications</li>
+              <li><span>2024</span><br />Certified in Digital Marketing Internship</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+      <h1 class="sub-title">My Services</h1>
+      <div class="services-list">
+        <div>
+          <i class="fa-solid fa-code"></i>
+          <h2>Web Development</h2>
+          <p>Creating modern, user-friendly websites using HTML, CSS, and JavaScript.</p>
+          <a href="#">Learn more</a>
+        </div>
+        <div>
+          <i class="fa-solid fa-database"></i>
+          <h2>Data Analytics</h2>
+          <p>Analyzing business data using SQL and cloud tools like Microsoft Azure.</p>
+          <a href="#">Learn more</a>
+        </div>
+        <div>
+          <i class="fa-solid fa-bullhorn"></i>
+          <h2>Digital Marketing</h2>
+          <p>Running SEO strategies and digital campaigns to boost online visibility.</p>
+          <a href="#">Learn more</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio">
+      <h1 class="sub-title">My Work</h1>
+      <div class="work-list">
+        <div class="work">
+          <img src="./photos/work-1.jpeg" alt="To-Do List App" />
+          <div class="layer">
+            <h3>To-Do List</h3>
+            <p>Add & Manage Tasks – Quickly create tasks you need to complete.</p>
+            <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <div class="work">
+          <img src="./photos/work-2.jpeg" alt="Music App" />
+          <div class="layer">
+            <h3>Music App</h3>
+            <p>Stream and share your favorite music worldwide.</p>
+            <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <div class="work">
+          <img src="./photos/work-3.jpeg" alt="Online Shopping App" />
+          <div class="layer">
+            <h3>Online Shopping App</h3>
+            <p>Shop with confidence and security from home.</p>
+            <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+          </div>
+        </div>
+      </div>
+      <a href="#" class="btn">See more</a>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="row">
+        <div class="contact-left">
+          <h1 class="sub-title">Contact Me</h1>
+          <p><i class="fa-solid fa-paper-plane"></i> <a href="mailto:tusharinarekar@gmail.com">shrawanimirashe29@gmail.com</a></p>
+          <p><i class="fa-solid fa-square-phone"></i> <a href="tel:+918010387926">+91 8010387926</a></p>
+          <div class="social-icons">
+            <a href="mailto:shrawanimirashe29@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="www.linkedin.com/in/shrawani-mirashe-a1430228b" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i></a>
+          </div>
+          <a href="my-cv.docx" download class="btn btn2">Download CV</a>
+        </div>
+        <div class="contact-right">
+          <form name="submit-to-google-sheet">
+            <input type="text" name="Name" placeholder="Your Name" required />
+            <input type="email" name="Email" placeholder="Your Email" required />
+            <textarea name="Message" rows="6" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn btn2">Submit</button>
+          </form>
+          <span id="message"></span>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>© Shrawani </p>
+      </div>
+    </section>
+  </div>
+
+  <!-- Scripts -->
+  <script>
+    function opentab(evt, tabname) {
+      const tablinks = document.querySelectorAll(".tab-links");
+      const tabcontents = document.querySelectorAll(".tab-contents");
+
+      tablinks.forEach(tab => tab.classList.remove("active-link"));
+      tabcontents.forEach(content => content.classList.remove("active-tab"));
+
+      document.getElementById(tabname).classList.add("active-tab");
+      evt.currentTarget.classList.add("active-link");
+    }
+
+    const scriptURL = 'https://script.google.com/macros/s/AKfycbwOqDNKiqWQLm2a3jIanQcrhKLB872DSAIJg8JU8czldt9EsZd_x5wmW4NxYxLM5mwN5g/exec';
+    const form = document.forms['submit-to-google-sheet'];
+    const message = document.getElementById("message");
+
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      fetch(scriptURL, {
+        method: 'POST',
+        body: new FormData(form)
+      })
+        .then(response => {
+          message.innerHTML = "Message sent successfully!";
+          setTimeout(() => message.innerHTML = "", 5000);
+          form.reset();
+        })
+        .catch(error => console.error('Error!', error.message));
+    });
+  </script>
+
+</body>
+
+</html>
